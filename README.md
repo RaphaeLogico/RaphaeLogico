@@ -4,12 +4,14 @@ I'm a Senior .NET Software Engineer based in Portugal. I work mainly with **C# a
 
 ## Selected work
 
+**[Marvim](https://github.com/RaphaeLogico/Marvim)** · C#, .NET 10, Telegram, Gemini/OpenAI
+- Personal assistant that turns Telegram messages, photos and voice into Obsidian notes, reminders and shopping lists
+- Built with spec-driven development and over 1,100 automated tests
+- Includes a [date and time picker Mini App](https://github.com/RaphaeLogico/marvim-miniapp) in plain JavaScript
+
 **[2D Shape Editor for Unity](https://github.com/Henry00IS/ShapeEditor)** · open source contributions, in review
 - [Fix for editor crashes](https://github.com/Henry00IS/ShapeEditor/pull/51) caused by self-touching polygons in the convex decomposition step
 - [Half-edge mesh builder](https://github.com/Henry00IS/ShapeEditor/pull/54) that creates RealtimeCSG brushes directly from polygon meshes, with tests
-
-**[marvim-miniapp](https://github.com/RaphaeLogico/marvim-miniapp)** · JavaScript, Telegram Mini Apps
-- Date and time picker that lets users schedule reminders inside a Telegram bot
 
 **[ShortestPath](https://github.com/RaphaeLogico/ShortestPath)** · C#, .NET, xUnit
 - Word ladder solver with a layered design, dependency injection and unit tests
