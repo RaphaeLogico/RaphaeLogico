@@ -9,11 +9,14 @@ I'm a Senior .NET Software Engineer based in Portugal. I work mainly with **C# a
 - [Half-edge mesh builder](https://github.com/Henry00IS/ShapeEditor/pull/54) that creates RealtimeCSG brushes directly from polygon meshes, with tests
 
 **[marvim-miniapp](https://github.com/RaphaeLogico/marvim-miniapp)** · JavaScript, Telegram Mini Apps
-Date and time picker that lets users schedule reminders inside a Telegram bot.
+- Date and time picker that lets users schedule reminders inside a Telegram bot
+
+**[ShortestPath](https://github.com/RaphaeLogico/ShortestPath)** · C#, .NET, xUnit
+- Word ladder solver with a layered design, dependency injection and unit tests
 
 ## Tech
 
-C# · .NET · Unity · JavaScript · HTML/CSS · Git
+C# · .NET · Unity · JavaScript · HTML/CSS · xUnit · Git
 
 ## Contact
 
